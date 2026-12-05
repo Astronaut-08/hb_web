@@ -43,12 +43,12 @@ button { color: inherit; font: inherit; }
 button:focus-visible, [tabindex="0"]:focus-visible { outline: 2px solid var(--birthday-accent); outline-offset: 3px; }
 
 .birthday-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
-.birthday-heading { position: relative; }
+.birthday-heading { position: relative; padding-left: 10px;}
 .birthday-heading::before {
   content: '✦';
   position: absolute;
-  top: 4px;
-  left: -25px;
+  top: -2px;
+  left: -7px;
   color: #d69c50;
   font-size: 15px;
 }

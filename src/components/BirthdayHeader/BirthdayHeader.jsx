@@ -6,7 +6,7 @@ export default function BirthdayHeader( { activatedId, onSelect } ) {
     <header className="birthday-header">
       <div className="birthday-heading">
         <p className="eyebrow">Атлас · Європа · {PLACES.length} місць</p>
-        <h1 className='title'>Альбом Подорожера</h1>
+        <h1 className='title'>Альбом Подорожера (Ляни)</h1>
         <p className='lede'>
           Рекомендований марштур:{` `} 
           <span>
